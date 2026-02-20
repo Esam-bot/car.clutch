@@ -1,0 +1,542 @@
+[
+    {
+      "id": 1,
+      "vehicle": {
+        "year": 2024,
+        "make": "Toyota",
+        "model": "Tacoma",
+        "trim": "TRD Sport Double Cab",
+        "mileage": 23332,
+        "color": "Midnight Black",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 6-Speed",
+        "engine": "3.5L V6",
+        "drivetrain": "4WD"
+      },
+      "pricing": {
+        "salePrice": 53590,
+        "originalPrice": 55990,
+        "biweekly": 359,
+        "monthly": 718,
+        "downPayment": 0,
+        "leaseRate": 2.9
+      },
+      "features": ["4WD", "Bluetooth", "Backup Camera", "Apple CarPlay", "Heated Seats", "Tow Package"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=400",
+      "car_make": "Toyota",
+      "car_model": "Tacoma",
+      "car_model_year": 2024,
+      "car_vin_num": "1G6DP1E3XD0269038",
+      "car_description": "2024 Toyota Tacoma TRD Sport - Perfect for off-road adventures with premium features.",
+      "car_price": 53590,
+      "car_downpayment": 0
+    },
+    {
+      "id": 2,
+      "vehicle": {
+        "year": 2023,
+        "make": "Jeep",
+        "model": "Wrangler",
+        "trim": "Sahara",
+        "mileage": 50174,
+        "color": "Bright White",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 8-Speed",
+        "engine": "3.6L V6",
+        "drivetrain": "4WD"
+      },
+      "pricing": {
+        "salePrice": 38690,
+        "originalPrice": 42999,
+        "biweekly": 262,
+        "monthly": 524,
+        "downPayment": 0,
+        "leaseRate": 3.5
+      },
+      "features": ["4WD", "Hard Top", "Leather Seats", "Uconnect System", "Off-Road Tires", "Winch"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?w=400",
+      "car_make": "Jeep",
+      "car_model": "Wrangler",
+      "car_model_year": 2023,
+      "car_vin_num": "WAUFGAFC3EN268464",
+      "car_description": "2023 Jeep Wrangler Sahara - Iconic off-roader with modern comforts.",
+      "car_price": 38690,
+      "car_downpayment": 0
+    },
+    {
+      "id": 3,
+      "vehicle": {
+        "year": 2021,
+        "make": "Nissan",
+        "model": "Versa",
+        "trim": "SV",
+        "mileage": 118219,
+        "color": "Gun Metallic",
+        "fuelType": "Gasoline",
+        "transmission": "CVT",
+        "engine": "1.6L 4-Cylinder",
+        "drivetrain": "FWD"
+      },
+      "pricing": {
+        "salePrice": 14990,
+        "originalPrice": 16990,
+        "biweekly": 107,
+        "monthly": 214,
+        "downPayment": 0,
+        "leaseRate": 4.5
+      },
+      "features": ["Bluetooth", "Backup Camera", "Keyless Entry", "Remote Start", "Economy", "Apple CarPlay"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=400",
+      "car_make": "Nissan",
+      "car_model": "Versa",
+      "car_model_year": 2021,
+      "car_vin_num": "WP0AA2A85CS110441",
+      "car_description": "2021 Nissan Versa SV - Reliable and fuel-efficient compact sedan.",
+      "car_price": 14990,
+      "car_downpayment": 0
+    },
+    {
+      "id": 4,
+      "vehicle": {
+        "year": 2024,
+        "make": "Ford",
+        "model": "F-150",
+        "trim": "Lariat",
+        "mileage": 12450,
+        "color": "Oxford White",
+        "fuelType": "Hybrid",
+        "transmission": "Automatic 10-Speed",
+        "engine": "3.5L PowerBoost V6",
+        "drivetrain": "4WD"
+      },
+      "pricing": {
+        "salePrice": 67890,
+        "originalPrice": 69990,
+        "biweekly": 449,
+        "monthly": 898,
+        "downPayment": 4999,
+        "leaseRate": 2.5
+      },
+      "features": ["Hybrid", "Pro Power Onboard", "12\" Touchscreen", "Bang & Olufsen Sound", "Massage Seats", "Adaptive Cruise"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1580274455191-1c62238fa333?w=400",
+      "car_make": "Ford",
+      "car_model": "F-150",
+      "car_model_year": 2024,
+      "car_vin_num": "WP0AB2A96BS540693",
+      "car_description": "2024 Ford F-150 Lariat - The ultimate luxury pickup with hybrid power.",
+      "car_price": 67890,
+      "car_downpayment": 4999
+    },
+    {
+      "id": 5,
+      "vehicle": {
+        "year": 2023,
+        "make": "Honda",
+        "model": "CR-V",
+        "trim": "EX-L",
+        "mileage": 28934,
+        "color": "Crystal Black Pearl",
+        "fuelType": "Gasoline",
+        "transmission": "CVT",
+        "engine": "1.5L Turbo",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 35990,
+        "originalPrice": 37990,
+        "biweekly": 239,
+        "monthly": 478,
+        "downPayment": 2999,
+        "leaseRate": 3.9
+      },
+      "features": ["AWD", "Honda Sensing", "Leather", "Panoramic Roof", "Wireless Charging", "Power Tailgate"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1568844293986-ca40c05f9c9c?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1568844293986-ca40c05f9c9c?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1568844293986-ca40c05f9c9c?w=400",
+      "car_make": "Honda",
+      "car_model": "CR-V",
+      "car_model_year": 2023,
+      "car_vin_num": "JTDKDTB34F1626935",
+      "car_description": "2023 Honda CR-V EX-L - Family-friendly SUV with advanced safety.",
+      "car_price": 35990,
+      "car_downpayment": 2999
+    },
+    {
+      "id": 6,
+      "vehicle": {
+        "year": 2024,
+        "make": "Tesla",
+        "model": "Model 3",
+        "trim": "Performance",
+        "mileage": 5678,
+        "color": "Pearl White",
+        "fuelType": "Electric",
+        "transmission": "Single-Speed",
+        "engine": "Dual Motor",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 53990,
+        "originalPrice": 55990,
+        "biweekly": 359,
+        "monthly": 718,
+        "downPayment": 4999,
+        "leaseRate": 2.9
+      },
+      "features": ["Autopilot", "Glass Roof", "15\" Display", "Premium Sound", "Acceleration Boost", "Phone Key"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?w=400",
+      "car_make": "Tesla",
+      "car_model": "Model 3",
+      "car_model_year": 2024,
+      "car_vin_num": "1D7RB1GT6BS448859",
+      "car_description": "2024 Tesla Model 3 Performance - Zero emissions with incredible speed.",
+      "car_price": 53990,
+      "car_downpayment": 4999
+    },
+    {
+      "id": 7,
+      "vehicle": {
+        "year": 2022,
+        "make": "BMW",
+        "model": "X5",
+        "trim": "xDrive40i",
+        "mileage": 45678,
+        "color": "Alpine White",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 8-Speed",
+        "engine": "3.0L Turbo Inline-6",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 58990,
+        "originalPrice": 62990,
+        "biweekly": 389,
+        "monthly": 778,
+        "downPayment": 5999,
+        "leaseRate": 4.9
+      },
+      "features": ["Luxury Package", "M Sport", "Panoramic Roof", "Harmon Kardon", "Heated Seats", "Laser Lights"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1555215695-3004980ad54e?w=400",
+      "car_make": "BMW",
+      "car_model": "X5",
+      "car_model_year": 2022,
+      "car_vin_num": "WAURV78T69A078819",
+      "car_description": "2022 BMW X5 xDrive40i - Luxury SUV with ultimate driving machine DNA.",
+      "car_price": 58990,
+      "car_downpayment": 5999
+    },
+    {
+      "id": 8,
+      "vehicle": {
+        "year": 2023,
+        "make": "Chevrolet",
+        "model": "Silverado",
+        "trim": "High Country",
+        "mileage": 34567,
+        "color": "Red Hot",
+        "fuelType": "Diesel",
+        "transmission": "Automatic 10-Speed",
+        "engine": "3.0L Duramax",
+        "drivetrain": "4WD"
+      },
+      "pricing": {
+        "salePrice": 67890,
+        "originalPrice": 69990,
+        "biweekly": 449,
+        "monthly": 898,
+        "downPayment": 3999,
+        "leaseRate": 3.5
+      },
+      "features": ["Diesel", "Leather", "Sunroof", "Navigation", "Bed Liner", "Trailer Package"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1606016159991-dfe4f2746ad5?w=400",
+      "car_make": "Chevrolet",
+      "car_model": "Silverado",
+      "car_model_year": 2023,
+      "car_vin_num": "3D7JV1EP1BG810095",
+      "car_description": "2023 Chevrolet Silverado High Country - Luxury meets capability.",
+      "car_price": 67890,
+      "car_downpayment": 3999
+    },
+    {
+      "id": 9,
+      "vehicle": {
+        "year": 2024,
+        "make": "Kia",
+        "model": "Telluride",
+        "trim": "SX",
+        "mileage": 12345,
+        "color": "Everlasting Silver",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 8-Speed",
+        "engine": "3.8L V6",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 48990,
+        "originalPrice": 51990,
+        "biweekly": 329,
+        "monthly": 658,
+        "downPayment": 2999,
+        "leaseRate": 3.9
+      },
+      "features": ["Premium Package", "VIP Seating", "Dual Sunroof", "Harman Kardon", "360 Camera", "Blind Spot Monitor"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1672226373195-32e65d281654?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1672226373195-32e65d281654?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1672226373195-32e65d281654?w=400",
+      "car_make": "Kia",
+      "car_model": "Telluride",
+      "car_model_year": 2024,
+      "car_vin_num": "5J8TB2H24CA558698",
+      "car_description": "2024 Kia Telluride SX - Award-winning family SUV with premium features.",
+      "car_price": 48990,
+      "car_downpayment": 2999
+    },
+    {
+      "id": 10,
+      "vehicle": {
+        "year": 2023,
+        "make": "Mazda",
+        "model": "CX-5",
+        "trim": "Signature",
+        "mileage": 23456,
+        "color": "Soul Red Crystal",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 6-Speed",
+        "engine": "2.5L Turbo",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 38990,
+        "originalPrice": 40990,
+        "biweekly": 259,
+        "monthly": 518,
+        "downPayment": 1999,
+        "leaseRate": 3.5
+      },
+      "features": ["Turbo", "Leather", "Bose Sound", "Heated Steering", "Head-up Display", "Signature Lights"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1554744513-38c8914699de?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1554744513-38c8914699de?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1554744513-38c8914699de?w=400",
+      "car_make": "Mazda",
+      "car_model": "CX-5",
+      "car_model_year": 2023,
+      "car_vin_num": "VNKKTUD30FA045316",
+      "car_description": "2023 Mazda CX-5 Signature - Upscale compact SUV with engaging drive.",
+      "car_price": 38990,
+      "car_downpayment": 1999
+    },
+    {
+      "id": 11,
+      "vehicle": {
+        "year": 2024,
+        "make": "Hyundai",
+        "model": "Santa Fe",
+        "trim": "Calligraphy",
+        "mileage": 8765,
+        "color": "Hampton Gray",
+        "fuelType": "Hybrid",
+        "transmission": "Automatic 6-Speed",
+        "engine": "1.6L Turbo Hybrid",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 45990,
+        "originalPrice": 47990,
+        "biweekly": 309,
+        "monthly": 618,
+        "downPayment": 2999,
+        "leaseRate": 3.5
+      },
+      "features": ["Hybrid", "Panoramic Roof", "Relaxation Seats", "Bose Audio", "Digital Key", "Remote Parking"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1621007947382-9b9994651d1b?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1621007947382-9b9994651d1b?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1621007947382-9b9994651d1b?w=400",
+      "car_make": "Hyundai",
+      "car_model": "Santa Fe",
+      "car_model_year": 2024,
+      "car_vin_num": "1G6DP1E3XD0269040",
+      "car_description": "2024 Hyundai Santa Fe Calligraphy - Bold design meets hybrid efficiency.",
+      "car_price": 45990,
+      "car_downpayment": 2999
+    },
+    {
+      "id": 12,
+      "vehicle": {
+        "year": 2023,
+        "make": "Ram",
+        "model": "1500",
+        "trim": "Limited",
+        "mileage": 34567,
+        "color": "Delmonico Red",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 8-Speed",
+        "engine": "5.7L HEMI V8",
+        "drivetrain": "4WD"
+      },
+      "pricing": {
+        "salePrice": 65990,
+        "originalPrice": 68990,
+        "biweekly": 439,
+        "monthly": 878,
+        "downPayment": 4999,
+        "leaseRate": 4.5
+      },
+      "features": ["HEMI V8", "Air Suspension", "12\" Screen", "RamBox", "Split Tailgate", "Night Edition"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1566937169390-7be4c3e8d5e9?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1566937169390-7be4c3e8d5e9?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1566937169390-7be4c3e8d5e9?w=400",
+      "car_make": "Ram",
+      "car_model": "1500",
+      "car_model_year": 2023,
+      "car_vin_num": "WAUFGAFC3EN268465",
+      "car_description": "2023 Ram 1500 Limited - Luxury pickup with HEMI power.",
+      "car_price": 65990,
+      "car_downpayment": 4999
+    },
+    {
+      "id": 13,
+      "vehicle": {
+        "year": 2024,
+        "make": "Subaru",
+        "model": "Outback",
+        "trim": "Wilderness",
+        "mileage": 9876,
+        "color": "Geyser Blue",
+        "fuelType": "Gasoline",
+        "transmission": "CVT",
+        "engine": "2.4L Turbo",
+        "drivetrain": "AWD"
+      },
+      "pricing": {
+        "salePrice": 39990,
+        "originalPrice": 41990,
+        "biweekly": 269,
+        "monthly": 538,
+        "downPayment": 1999,
+        "leaseRate": 3.5
+      },
+      "features": ["AWD Standard", "Wilderness Package", "Off-Road Tires", "Roof Rack", "StarTex Seats", "X-Mode"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1619017737656-23b0cec8f7ff?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1619017737656-23b0cec8f7ff?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1619017737656-23b0cec8f7ff?w=400",
+      "car_make": "Subaru",
+      "car_model": "Outback",
+      "car_model_year": 2024,
+      "car_vin_num": "WP0AA2A85CS110442",
+      "car_description": "2024 Subaru Outback Wilderness - Adventure-ready wagon with rugged capability.",
+      "car_price": 39990,
+      "car_downpayment": 1999
+    },
+    {
+      "id": 14,
+      "vehicle": {
+        "year": 2023,
+        "make": "Audi",
+        "model": "Q5",
+        "trim": "Premium Plus",
+        "mileage": 28934,
+        "color": "Glacier White",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 7-Speed",
+        "engine": "2.0L Turbo",
+        "drivetrain": "Quattro AWD"
+      },
+      "pricing": {
+        "salePrice": 49990,
+        "originalPrice": 53990,
+        "biweekly": 339,
+        "monthly": 678,
+        "downPayment": 3999,
+        "leaseRate": 4.5
+      },
+      "features": ["Quattro", "Virtual Cockpit", "Bang & Olufsen", "S Line", "Ambient Lighting", "Matrix LED"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1606220588913-b3a220b8d6f5?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1606220588913-b3a220b8d6f5?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1606220588913-b3a220b8d6f5?w=400",
+      "car_make": "Audi",
+      "car_model": "Q5",
+      "car_model_year": 2023,
+      "car_vin_num": "JTDKDTB34F1626936",
+      "car_description": "2023 Audi Q5 Premium Plus - German engineering with luxury comfort.",
+      "car_price": 49990,
+      "car_downpayment": 3999
+    },
+    {
+      "id": 15,
+      "vehicle": {
+        "year": 2024,
+        "make": "Volkswagen",
+        "model": "Atlas",
+        "trim": "SEL Premium",
+        "mileage": 5678,
+        "color": "Deep Black Pearl",
+        "fuelType": "Gasoline",
+        "transmission": "Automatic 8-Speed",
+        "engine": "3.6L V6",
+        "drivetrain": "4Motion AWD"
+      },
+      "pricing": {
+        "salePrice": 51990,
+        "originalPrice": 53990,
+        "biweekly": 349,
+        "monthly": 698,
+        "downPayment": 2999,
+        "leaseRate": 3.5
+      },
+      "features": ["3-Row Seating", "Digital Cockpit", "Fender Audio", "Panoramic Roof", "Captain Chairs", "Remote Start"],
+      "images": {
+        "main": "https://images.unsplash.com/photo-1621007947382-9b9994651d1c?w=400",
+        "thumbnail": "https://images.unsplash.com/photo-1621007947382-9b9994651d1c?w=200"
+      },
+      "car_img": "https://images.unsplash.com/photo-1621007947382-9b9994651d1c?w=400",
+      "car_make": "Volkswagen",
+      "car_model": "Atlas",
+      "car_model_year": 2024,
+      "car_vin_num": "1D7RB1GT6BS448860",
+      "car_description": "2024 Volkswagen Atlas SEL Premium - Spacious German SUV for the whole family.",
+      "car_price": 51990,
+      "car_downpayment": 2999
+    }
+  ]
